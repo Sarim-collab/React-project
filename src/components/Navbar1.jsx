@@ -9,7 +9,12 @@ function Navbar1() {
   return (
     <Navbar expand="lg" className="bg-body-tertiary">
       <Container fluid>
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWbIAXjkb5gktuttDNqxS5ubaH_OpXMPhoSmIWQmF0NQ&s=10" width="90" height="80" alt="" />
+        <nav className="navbar">
+        <div className="logo">
+          <span>CAR</span>HUB
+        </div>
+        </nav>
+
         <Navbar.Brand href="#"></Navbar.Brand>
         <Navbar.Toggle aria-controls="navbarScroll" />
         <Navbar.Collapse id="navbarScroll">
@@ -20,11 +25,11 @@ function Navbar1() {
           >
            <nav> 
       <Link id="navbar-nav" to="/">Home</Link>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      <Link id="navbar-nav" to="/Blog">Blog</Link>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      
       <Link id="navbar-nav" to="/Contact">Contact</Link>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      <Link id="navbar-nav" to="/Pages">Pages</Link>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      
       <Link id="navbar-nav" to="/Products">Products</Link>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      <Link id="navbar-nav" to="/Shop">Shop</Link>
+      
 </nav>
           </Nav>
           <Form className="d-flex">
